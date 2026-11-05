@@ -1,10 +1,28 @@
-import { useState } from 'react'
+import { useState, useEffect } from 'react'
 import { projects } from '../data/content'
+import { projectHash, projectFromHash } from '../utils/projectLinks'
 import ProjectPreview from './ProjectPreview'
 
 export default function Projects() {
   const [expandedProjectId, setExpandedProjectId] = useState(null)
-  const [previewProject, setPreviewProject] = useState(null)
+  // A shared link like /#project-tableau opens that project's preview on load
+  const [previewProject, setPreviewProject] = useState(projectFromHash)
+
+  useEffect(() => {
+    const onHashChange = () => setPreviewProject(projectFromHash())
+    window.addEventListener('hashchange', onHashChange)
+    return () => window.removeEventListener('hashchange', onHashChange)
+  }, [])
+
+  const openPreview = (project) => {
+    window.history.pushState(null, '', projectHash(project))
+    setPreviewProject(project)
+  }
+
+  const closePreview = () => {
+    window.history.replaceState(null, '', '#projects')
+    setPreviewProject(null)
+  }
 
   const toggleExpand = (id) => {
     setExpandedProjectId((prev) => (prev === id ? null : id))
@@ -37,13 +55,23 @@ export default function Projects() {
             return (
               <article
                 key={project.id}
+                id={`project-${project.id}`}
                 className="group flex flex-col rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:border-[var(--color-accent)]/40 hover:shadow-md dark:border-slate-700 dark:bg-slate-950 dark:hover:border-[var(--color-accent)]/50"
               >
                 <span className="inline-flex w-fit rounded-full bg-sky-100 px-3 py-1 text-xs font-semibold text-sky-800 dark:bg-sky-950/60 dark:text-sky-200">
                   {project.tag}
                 </span>
                 <h3 className="mt-4 font-display text-xl font-semibold text-slate-900 dark:text-white">
-                  {project.title}
+                  <a
+                    href={projectHash(project)}
+                    onClick={(e) => {
+                      e.preventDefault()
+                      openPreview(project)
+                    }}
+                    className="transition hover:text-[var(--color-accent)]"
+                  >
+                    {project.title}
+                  </a>
                 </h3>
                 <ul className="mt-2 space-y-2 text-sm leading-relaxed text-slate-600 dark:text-slate-400 list-disc list-inside">
                   {(isExpanded ? descriptionBullets : excerptBullets).map((bullet, index) => (
@@ -60,7 +88,7 @@ export default function Projects() {
                 {/* Preview and Download Buttons */}
                 <div className="mt-4 flex gap-3">
                   <button
-                    onClick={() => setPreviewProject(project)}
+                    onClick={() => openPreview(project)}
                     className="flex-1 inline-flex items-center justify-center gap-2 px-3 py-2 rounded-lg bg-[var(--color-accent)]/10 text-sm font-semibold text-[var(--color-accent)] hover:bg-[var(--color-accent)]/20 transition"
                   >
                     <svg className="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -87,7 +115,7 @@ export default function Projects() {
       </div>
       
       {/* Project Preview Modal */}
-      <ProjectPreview isOpen={!!previewProject} onClose={() => setPreviewProject(null)} project={previewProject} />
+      <ProjectPreview isOpen={!!previewProject} onClose={closePreview} project={previewProject} />
     </section>
   )
 }
