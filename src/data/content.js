@@ -8,7 +8,7 @@ export const profile = {
   location: 'Open to remote · hybrid · on-site',
   email: 'sushantbhatta7@gmail.com',
   linkedin: 'https://www.linkedin.com/in/sushantbhatta7/',
-  profileImage: '/sushant.jpg',
+  profileImage: '/modern-corporate-headshot.png',
 }
 
 export const carouselSlides = [
@@ -263,4 +263,3 @@ export const researchBackground = {
     },
   ],
 }
-
