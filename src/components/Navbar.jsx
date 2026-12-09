@@ -6,8 +6,8 @@ const RESUME_URL = '/resume.pdf?v=20261003'
 const links = [
   { href: '#about', label: 'About' },
   { href: '#experience', label: 'Experience' },
-  { href: '#research-background', label: 'Research' },
   { href: '#projects', label: 'Projects' },
+  { href: '#research-background', label: 'Research' },
   { href: '#blog', label: 'Blog' },
   { href: '#contact', label: 'Contact' },
 ]

@@ -27,21 +27,22 @@ export const carouselSlides = [
 ]
 
 export const highlights = [
-  { value: '4+', label: 'Years of Professional Experience', sub: 'Data operations • Analytics → Marketing' },
-  { value: '10M+', label: 'Records Across Team Operations', sub: 'Client-mandated error threshold below 1%' },
-  { value: '32–35', label: 'Team Members Coordinated', sub: 'Performance monitoring • Quality assurance • Coaching ' },
+  { value: '4+', label: 'Years of Professional Experience', sub: 'Data operations · Analytics · Marketing' },
+  { value: '10M+', label: 'Records Across Team-Level Operations', sub: 'Client-mandated error threshold: below 1%' },
+  { value: '32–35', label: 'Team Members Coordinated', sub: 'Performance monitoring · Quality assurance · Coaching' },
   {
     value: '52%',
     label: 'Lead-to-Customer Conversion',
-    sub: '23 of 44 B2B leads converted to recurring customers through outreach campaigns',
+    sub: '23 of 44 B2B leads converted to recurring customers · Outreach campaigns',
   },
 ]
 
 export const aboutParagraphs = [
   "I'm a multidisciplinary analytics professional with experience in data operations, business analytics, marketing performance, customer insights, and behavioral research. I combine analytical thinking with business context and an understanding of human behavior.",
-  'I began my professional journey in data at CloudFactory, where I spent four years on large-scale data operations, quality assurance, and performance reporting. Working across 10M+ records, I promoted to Team Captain and coordinated 32–35 team members while improving reporting, data quality, and operational processes.',
-  'At Golden City Wholesale, I apply analytics to sales performance, customer retention, inventory decisions, and market research. As an intern, I generated 44 B2B leads and converted 23 into recurring customers, achieving a 52% conversion rate.',
-  'My M.S. in Marketing Analytics & Insights at Wright State University (GPA: 3.80/4.00) strengthened my skills in statistical analysis, forecasting, predictive modeling, and digital marketing. I work with Excel, Google Sheets, QuickBooks, SPSS, GA4, SQL, Power BI, Tableau, and RapidMiner, and use analytics to investigate what drives results and translate findings into meaningful decisions.',
+  'My professional journey began at CloudFactory, where I spent four years working in large-scale data operations, quality assurance, and performance analytics. I contributed to team operations handling 10M+ records and earned a promotion to Team Captain, coordinating 32–35 team members while improving reporting, training, and operational processes.',
+  'At Golden City Wholesale, I apply analytics to sales performance, customer retention, inventory decisions, and competitive research. My M.S. in Marketing Analytics & Insights from Wright State University (GPA: 3.80/4.00) further strengthened my expertise in statistical analysis, demand forecasting, predictive modeling, and digital marketing analytics.',
+  'My professional and academic work includes Excel, Google Sheets, QuickBooks reporting, SPSS, and GA4. I am developing my capabilities in SQL, Power BI, Tableau, and RapidMiner through projects and self-directed learning.',
+  'With an academic background in finance and counseling psychology, I approach analytics from both a business and behavioral perspective—investigating what drives results and translating findings into meaningful decisions.',
 ]
 
 
@@ -61,7 +62,7 @@ export const skills = [
   },
   {
     title: 'Data Operations & Leadership',
-    items: ['Data Cleaning & Transformation', 'Data Quality Assurance', 'Root Cause Analysis', 'Operational Analytics', 'Process Improvement', 'Performance Management'],
+    items: ['Data Cleaning & Transformation', 'Data Quality Assurance', 'Root Cause Analysis', 'Operational Analytics', 'Process Improvement', 'Performance Management', 'Team Leadership & Coaching'],
   },
 ]
 
@@ -69,11 +70,11 @@ export const experience = [
   {
     company: 'Golden City Wholesale LLC',
     role: 'Marketing & Business Development Analyst',
-    period: 'Aug 2026 - Present',
-    type: 'Full time',
+    period: 'Aug 2026 – Present',
+    type: 'Full-time',
     summary: [
       'Analyze QuickBooks sales reports to identify fast-moving SKUs, repeat buyers, and aged inventory, informing reorder and pre-season stocking decisions.',
-      'Manage customer retention outreach for a recurring base of 40-60 B2B accounts, identifying re-engagement opportunities based on customer relationships and new inventory availability.',
+      'Manage customer retention outreach for a recurring base of 40–60 B2B accounts, identifying re-engagement opportunities based on customer relationships and new inventory availability.',
       'Track and report monthly Google Business Profile performance, monitoring visibility, calls, direction requests, and customer engagement.',
       'Conduct market and competitor research to identify business opportunities, competitive positioning, and emerging market trends, providing actionable findings to management.',
     ],
@@ -81,7 +82,7 @@ export const experience = [
   {
     company: 'Golden City Wholesale LLC',
     role: 'Sales and Social Media Marketing Intern',
-    period: 'May 2025 — Apr 2026',
+    period: 'May 2025 – Apr 2026',
     type: 'Internship',
     summary: [
       'Generated 44 B2B leads through Meta Ads campaigns and WhatsApp outreach, converting 23 into recurring customers and achieving a 52% lead-to-customer conversion rate.',
@@ -92,8 +93,8 @@ export const experience = [
   },
   {
     company: 'Umanga Nepal',
-    role: 'Program Coordinator & Psycho-social Counselor',
-    period: 'Oct 2021 — Nov 2023',
+    role: 'Program Coordinator & Psychosocial Counselor',
+    period: 'Oct 2021 – Nov 2023',
     summary: [
       'Coordinated 10+ mental wellbeing programs reaching 500+ participants, managing budgets, logistics, scheduling, participant recruitment, and stakeholder communication.',
       "Designed participant surveys, analyzed feedback using Excel and Google Sheets, and prepared post-program evaluation reports to assess outcomes and inform future initiatives.",
@@ -105,8 +106,8 @@ export const experience = [
   },
   {
     company: 'CloudFactory Nepal (Sprout Technology Service Pvt. Ltd.)',
-    role: 'Data Specialist',
-    period: 'Oct 2019 — Nov 2023',
+    role: 'Data Specialist (Data Analysis & Quality Assurance)',
+    period: 'Oct 2019 – Nov 2023',
     type: 'Full-time',
     summary: [
       'Cleaned, transformed, audited, and validated high-volume client datasets, contributing to team operations handling 10M+ records under a client-mandated error threshold below 1%.',
@@ -122,6 +123,16 @@ export const experience = [
 ]
 export const projects = [
   {
+    id: 'demand-forecasting',
+    title: 'Demand Forecasting & Marketing Decision Support Capstone',
+    tag: 'Marketing Analytics',
+    excerpt:
+      'Forecasted monthly sales across furniture, office supplies, and technology categories to inform campaign timing and promotional planning.',
+    description:
+      'Analyzed 9,800 historical transactions across furniture, office supplies, and technology from 2015 to 2018. Aggregated sales into monthly category-level time series and compared seasonal-naive baselines, Holt-Winters smoothing, a SARIMA-style model, Ridge regression with calendar features, and a weighted ensemble. Used 2018 as the holdout period to compare forecast performance. Translated historical demand patterns into category-specific campaign timing and promotional recommendations. The report describes its 2019 projections as directional planning forecasts and notes that the data cannot quantify campaign impact.',
+    pdf: 'Demand Forecasting and Marketing Decision Support Capstone.pdf',
+  },
+  {
     id: 'rapidminer',
     title: 'Customer Purchase Behavior Prediction (RapidMiner)',
     tag: 'Product discovery',
@@ -129,7 +140,6 @@ export const projects = [
     description:
       'Developed predictive models to identify high-probability customers based on behavioral and transaction data. Compared multiple models (Neural Network, K-NN, Decision Tree, Naïve Bayes) to evaluate prediction accuracy. Applied ROC and AUC analysis to assess model performance in customer classification. Used lift and gain analysis to identify high-value customer segments for targeted marketing. Demonstrated how predictive insights can improve campaign targeting and marketing ROI.',
     pdf: 'Customer Purchase Behavior Prediction (RapidMiner).pdf',
-    href: '#',
   },
   {
     id: 'tableau',
@@ -137,9 +147,8 @@ export const projects = [
     tag: 'Tableau',
     excerpt: 'Built interactive dashboards to analyze sales and profit trends across products, regions, and market size.',
     description:
-      'Built interactive dashboards to analyze sales and profit trends across products, regions, and market size. Identified differences in product performance between small and large markets.Analyzed relationship between sales volume and profitability to support pricing and product decisions.Detected underperforming products and regions contributing to negative margins.Provided insights to support market segmentation and product strategy optimization',
+      'Built interactive dashboards to analyze sales and profit trends across products, regions, and market size. Identified differences in product performance between small and large markets. Analyzed the relationship between sales volume and profitability to support pricing and product decisions. Detected underperforming products and regions contributing to negative margins. Provided insights to support market segmentation and product strategy optimization.',
     pdf: 'Sales & Profit Analysis Dashboard (Tableau).pdf',
-    href: '#',
   },
   {
     id: 'spss',
@@ -147,9 +156,8 @@ export const projects = [
     tag: 'Analytics',
     excerpt: 'Conducted statistical analysis to evaluate factors influencing customer satisfaction and behavior.',
     description:
-      'Conducted statistical analysis to evaluate factors influencing student satisfaction and behavior.Applied hypothesis testing (t-tests, ANOVA, chi-square) to identify significant differences across groups.Analyzed relationships between demographic variables and satisfaction outcomes.Evaluated trends over time to understand changes in consumer sentiment.Interpreted results to generate insights relevant for decision-making and strategy',
+      'Conducted statistical analysis to evaluate factors influencing student satisfaction and behavior. Applied hypothesis testing (t-tests, ANOVA, chi-square) to identify significant differences across groups. Analyzed relationships between demographic variables and satisfaction outcomes. Evaluated trends over time to understand changes in consumer sentiment. Interpreted results to generate insights relevant to decision-making and strategy.',
     pdf: 'Consumer Behavior & Satisfaction Analysis (SPSS).pdf',
-    href: '#',
   },
   {
     id: 'marketing-campaign',
@@ -157,9 +165,8 @@ export const projects = [
     tag: 'Analytics',
     excerpt: 'Designed and evaluated a digital marketing campaign across Google Ads, Facebook Ads, and influencer marketing.',
     description:
-      'Designed and evaluated a digital marketing campaign using Google Ads, Facebook Ads, and influencer marketing.Analyzed campaign performance using key metrics such as impressions, CTR, CPC, and conversions.Identified audience segments and high-performing keywords driving engagement and conversions.Assessed effectiveness of different content formats, with video content showing higher engagement.Recommended optimization strategies including retargeting, A/B testing, and budget reallocation',
+      'Designed and evaluated a digital marketing campaign using Google Ads, Facebook Ads, and influencer marketing. Analyzed campaign performance using key metrics such as impressions, CTR, CPC, and conversions. Identified audience segments and high-performing keywords driving engagement and conversions. Assessed the effectiveness of different content formats, with video content showing higher engagement. Recommended optimization strategies including retargeting, A/B testing, and budget reallocation.',
     pdf: 'Multi-Channel Marketing Campaign Analytics (Google Ads & Social Media).pdf',
-    href: '#',
   },
   {
     id: 'social-media-analytics',
@@ -167,36 +174,55 @@ export const projects = [
     tag: 'Analytics',
     excerpt: 'Analyzed social media performance across multiple platforms and conducted competitor benchmarking.',
     description:
-      'Analyzed social media performance across multiple platforms to evaluate engagement patterns and audience behavior. Conducted competitor benchmarking to identify differences in content strategy and engagement outcomes.Identified high-performing content types (e.g., promotional videos, image-based posts) and optimal posting times.Evaluated audience interaction metrics (likes, shares, comments, views) to understand content effectiveness.Provided data-driven recommendations to improve content strategy and increase audience engagement',
+      'Analyzed social media performance across multiple platforms to evaluate engagement patterns and audience behavior. Conducted competitor benchmarking to identify differences in content strategy and engagement outcomes. Identified high-performing content types (e.g., promotional videos, image-based posts) and optimal posting times. Evaluated audience interaction metrics (likes, shares, comments, views) to understand content effectiveness. Provided data-driven recommendations to improve content strategy and increase audience engagement.',
     pdf: 'Social Media Analytics & Competitor Performance Analysis.pdf',
-    href: '#',
-  },  
+  },
 ]
 
 export const blogPosts = [
   {
-    date: 'Thursday, 23 April 2026',
+    date: 'November 20, 2026',
+    dateTime: '2026-11-20',
+    title: "Don't Just Listen to Reply. Listen to Understand",
+    excerpt:
+      'A reflection on the difference between listening to reply and listening to understand, and why patient attention matters.',
+    href: 'https://sushantbhatta7.blogspot.com/2026/11/dont-just-listen-to-reply-listen-to.html',
+  },
+  {
+    date: 'July 20, 2026',
+    dateTime: '2026-07-20',
+    title: 'The Light You Asked For',
+    excerpt:
+      'A personal reflection on listening, showing up for others, and becoming the support you once needed.',
+    href: 'https://sushantbhatta7.blogspot.com/2026/07/the-light-you-asked-for.html',
+  },
+  {
+    date: 'April 23, 2026',
+    dateTime: '2026-04-23',
     title: 'Life: The Most Underrated Teacher',
     excerpt:
       'Life rarely announces its lessons in advance. It doesn\'t follow a syllabus, it doesn\'t warn you before a test, and it certainly doesn\'t wait for you to feel ready. Yet, in its quiet, unpredictable way, it teaches some of the most profound truths we\'ll ever learn.',
     href: 'https://sushantbhatta7.blogspot.com/2026/04/life-most-underrated-teacher.html',
   },
   {
-    date: 'Sunday, 22 March 2026',
+    date: 'March 22, 2026',
+    dateTime: '2026-03-22',
     title: 'When Life Happens, The Books I Keep Coming Back To',
     excerpt:
       'On losing the reading habit, rediscovering it, and the pages that hold you together when everything else falls apart.',
     href: 'https://sushantbhatta7.blogspot.com/2026/03/when-life-happens-books-i-keep-coming.html',
   },
   {
-    date: 'Friday, 20 March 2026',
+    date: 'March 20, 2026',
+    dateTime: '2026-03-20',
     title: 'The 3 C’s That Are Slowly Killing Your Mind — And How to Break Free',
     excerpt:
       'There is a monk who once studied at IIT Bombay, one of the most competitive institutions in the world, and walked away from a promising career to dedicate his life to something far deeper.',
     href: 'https://sushantbhatta7.blogspot.com/2026/03/the-3-cs-that-are-slowly-killing-your.html',
   },
   {
-    date: 'Monday, 19 January 2026',
+    date: 'January 19, 2026',
+    dateTime: '2026-01-19',
     title: 'Life, Choices, and Trusting the Process',
     excerpt:
       'Some choices feel deliberate, carefully thought out, like stepping stones placed exactly where we want them.',
@@ -206,8 +232,9 @@ export const blogPosts = [
 
 export const researchBackground = {
   intro: [
-    "During my Post Graduate Diploma in Counseling Psychology, I completed a structured practicum spanning individual counseling casework, a WHO-designed intervention protocol, and standardized psychological assessment. Alongside it, I completed supervised field visits to ten mental-health and social-service institutions in Kathmandu, Nepal.",
-    "I'm applying that same rigor to questions of behavior and well-being beyond the therapy room, including how people make decisions, engage at work, and change over time.",
+    'My academic and professional background in counseling psychology complements my work in analytics by providing a deeper understanding of human behavior, decision-making, and research methodology.',
+    'During my Post Graduate Diploma in Counseling Psychology, I completed structured practicum work involving individual counseling, a WHO-designed intervention protocol, standardized psychological assessments, and supervised field visits to ten mental health and social service institutions.',
+    'These experiences developed my skills in structured assessment, outcome measurement, research methods, and evidence-informed decision-making—competencies that extend to consumer insights, healthcare research, and program evaluation.',
   ],
   experience: [
     {
@@ -230,7 +257,7 @@ export const researchBackground = {
       title: 'Professional Counseling Practice',
       period: '2021–2023',
       items: [
-        'Psycho-social Counselor, Umanga Nepal (intern May–Jul 2021, then Program Coordinator & Psycho-social Counselor)',
+        'Psychosocial Counselor, Umanga Nepal (intern May–July 2021, then Program Coordinator & Psychosocial Counselor)',
         'Delivered individual counseling online and ran mental health awareness programs',
       ],
     },
@@ -242,7 +269,7 @@ export const researchBackground = {
       ],
     },
     {
-      title: 'Suicide Risk Assessment',
+      title: 'Suicide Prevention Training',
       period: '2023',
       items: [
         'Completed "Counseling on Access to Lethal Means," Zero Suicide Institute',

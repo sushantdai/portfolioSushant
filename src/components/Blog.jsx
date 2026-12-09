@@ -20,7 +20,7 @@ export default function Blog() {
               <article className="flex h-full flex-col rounded-2xl border border-slate-200 bg-white p-6 shadow-sm dark:border-slate-700 dark:bg-slate-950">
                 <time
                   className="text-xs font-medium uppercase tracking-wider text-slate-500 dark:text-slate-400"
-                  dateTime={post.date}
+                  dateTime={post.dateTime}
                 >
                   {post.date}
                 </time>

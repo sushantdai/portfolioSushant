@@ -14,7 +14,7 @@ export default function ResearchBackground() {
           id="research-background-heading"
           className="font-display text-3xl font-bold tracking-tight text-slate-900 dark:text-white sm:text-4xl"
         >
-          Applied Psychology & Research Methods
+          Behavioral Research & Applied Psychology
         </h2>
 
         <div className="mt-6 space-y-4 text-slate-600 dark:text-slate-300">

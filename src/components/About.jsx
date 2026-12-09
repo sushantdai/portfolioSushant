@@ -14,7 +14,7 @@ export default function About() {
         >
           About me
         </h2>
-        <div className="mt-10 grid items-start gap-8 lg:grid-cols-[38%_62%] lg:gap-10">
+        <div className="mt-10 grid items-start gap-8 lg:grid-cols-[minmax(0,38fr)_minmax(0,62fr)] lg:gap-10">
           <div className="overflow-hidden rounded-2xl border border-slate-200 bg-slate-100 shadow-lg dark:border-slate-700 dark:bg-slate-800">
             <img
               src={profile.profileImage}

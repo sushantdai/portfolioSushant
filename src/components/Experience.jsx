@@ -27,19 +27,16 @@ export default function Experience() {
                     <h3 className="font-display text-lg font-bold uppercase tracking-wide text-slate-900 dark:text-white">
                       {job.company}
                       {job.type && (
-                        <span className="ml-2 text-xs font-normal text-slate-500 dark:text-slate-400">
+                        <span className="ml-2 inline-flex rounded-full border border-slate-200 px-2 py-0.5 text-xs font-medium normal-case text-slate-500 dark:border-slate-700 dark:text-slate-400">
                           {job.type}
                         </span>
                       )}
                     </h3>
                     <p className="mt-1 text-base font-medium text-[var(--color-accent)]">{job.role}</p>
                   </div>
-                  <time
-                    className="shrink-0 text-sm font-medium text-slate-500 dark:text-slate-400"
-                    dateTime={job.period}
-                  >
+                  <p className="shrink-0 text-sm font-medium text-slate-500 dark:text-slate-400">
                     {job.period}
-                  </time>
+                  </p>
                 </div>
                 <div>
                   {Array.isArray(job.summary) ? (

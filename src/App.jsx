@@ -19,8 +19,8 @@ function App() {
         <Highlights />
         <About />
         <Experience />
-        <ResearchBackground />
         <Projects />
+        <ResearchBackground />
         <Blog />
         <Contact />
       </main>
