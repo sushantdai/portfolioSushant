@@ -38,12 +38,10 @@ export const highlights = [
 ]
 
 export const aboutParagraphs = [
-  "I'm a multidisciplinary analytics professional with experience spanning data operations, business analytics, marketing performance, customer insights, and behavioral research. My approach combines analytical thinking with business context and an understanding of human behavior.",
-  'My professional journey in data began at CloudFactory, where I spent four years working across large-scale data operations, quality assurance, and performance reporting. I contributed to team operations handling 10M+ records and earned a promotion to Team Captain, coordinating 32-35 team members. My responsibilities extended beyond data validation to developing performance trackers, investigating recurring quality issues, improving operational processes, and supporting employee development.',
-  'At Golden City Wholesale, I apply analytical thinking to sales performance, customer retention, inventory decisions, and market research. During my earlier internship, I generated 44 B2B leads and converted 23 into recurring customers, achieving a 52% conversion rate.',
-  'Through my M.S. in Marketing Analytics & Insights at Wright State University (GPA: 3.80/4.00), I expanded my expertise in statistical analysis, demand forecasting, predictive modeling, business intelligence, and digital marketing analytics. In a graduate campaign project, my team generated 463 conversions over 51 days through performance-driven campaign adjustments.',
-  'I work with Excel, Google Sheets, QuickBooks reporting, SPSS, and GA4, while developing my technical capabilities in SQL, Power BI, Tableau, and RapidMiner through academic projects and self-directed practice.',
-  'My academic background in finance and counseling psychology adds another dimension to my analytical approach. For me, analytics is not just about understanding what the numbers say, but investigating what drives them and translating those findings into meaningful decisions.',
+  "I'm a multidisciplinary analytics professional with experience in data operations, business analytics, marketing performance, customer insights, and behavioral research. I combine analytical thinking with business context and an understanding of human behavior.",
+  'I began my professional journey in data at CloudFactory, where I spent four years on large-scale data operations, quality assurance, and performance reporting. Working across 10M+ records, I promoted to Team Captain and coordinated 32–35 team members while improving reporting, data quality, and operational processes.',
+  'At Golden City Wholesale, I apply analytics to sales performance, customer retention, inventory decisions, and market research. As an intern, I generated 44 B2B leads and converted 23 into recurring customers, achieving a 52% conversion rate.',
+  'My M.S. in Marketing Analytics & Insights at Wright State University (GPA: 3.80/4.00) strengthened my skills in statistical analysis, forecasting, predictive modeling, and digital marketing. I work with Excel, Google Sheets, QuickBooks, SPSS, GA4, SQL, Power BI, Tableau, and RapidMiner, and use analytics to investigate what drives results and translate findings into meaningful decisions.',
 ]
 
 
