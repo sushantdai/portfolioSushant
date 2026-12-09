@@ -2,9 +2,9 @@
 
 export const profile = {
   name: 'Sushant Bhatta',
-  title: 'Marketing Analytics | Data Analyst',
+  title: 'Data Analyst | Marketing & Business Analytics',
   tagline:
-    'I turn data into action by combining marketing analytics, business context, and research-driven thinking. From campaign performance to customer insights, I help teams understand what is working, why it matters, and what to do next.',
+    'I turn data into actionable insights by combining analytical expertise, business context, and research-driven thinking. With professional experience spanning data operations, performance analytics, marketing, and customer insights, I help organizations understand what is working, why it matters, and what to do next.',
   location: 'Open to remote · hybrid · on-site',
   email: 'sushantbhatta7@gmail.com',
   linkedin: 'https://www.linkedin.com/in/sushantbhatta7/',
@@ -27,20 +27,23 @@ export const carouselSlides = [
 ]
 
 export const highlights = [
-  { value: '4+', label: 'Years in Analytics & Marketing Experience', sub: 'End-to-end analysis • Data → Decision' },
-  { value: '10+', label: 'Campaigns & Data Projects', sub: 'From Analysis → Business Decisions' },
-  { value: '10+', label: 'Analytics Tools & Platforms', sub: 'SQL • Tableau • SPSS • Power BI ' },
+  { value: '4+', label: 'Years of Professional Experience', sub: 'Data operations • Analytics → Marketing' },
+  { value: '10M+', label: 'Records Across Team Operations', sub: 'Client-mandated error threshold below 1%' },
+  { value: '32–35', label: 'Team Members Coordinated', sub: 'Performance monitoring • Quality assurance • Coaching ' },
   {
     value: '52%',
-    label: 'lead-to-customer conversion (23 of 44 B2B leads)',
-    sub: '$1,897 budget managed, 463 conversions (project campaign) • 10M+ records analyzed (<1% error)',
+    label: 'Lead-to-Customer Conversion',
+    sub: '23 of 44 B2B leads converted to recurring customers through outreach campaigns',
   },
 ]
 
 export const aboutParagraphs = [
-  "My work spans customer relationship management, market research, campaign execution, and statistical analysis using Excel, QuickBooks reporting, SPSS, and GA4 in day-to-day work and coursework. I also build with SQL, Power BI, Tableau, and RapidMiner through graduate coursework and self-directed practice. Most of it comes down to the same question: what is actually driving the number, not just what the number says.",
-  'At Golden City Wholesale, that meant tracking which outreach channels converted best and achieving a 52% lead-to-customer conversion rate (23 of 44 leads). In my M.S. project at Wright State University (GPA 3.80), my team adjusted keyword targeting across Google Search, Facebook Ads, and LinkedIn Ads based on performance, driving 463 conversions over 51 days.',
-  "Earlier, I trained in counseling psychology and coordinated mental wellbeing programs in Nepal. That is where my underlying interest comes from: not just what people do, but why.",
+  "I'm a multidisciplinary analytics professional with experience spanning data operations, business analytics, marketing performance, customer insights, and behavioral research. My approach combines analytical thinking with business context and an understanding of human behavior.",
+  'My professional journey in data began at CloudFactory, where I spent four years working across large-scale data operations, quality assurance, and performance reporting. I contributed to team operations handling 10M+ records and earned a promotion to Team Captain, coordinating 32-35 team members. My responsibilities extended beyond data validation to developing performance trackers, investigating recurring quality issues, improving operational processes, and supporting employee development.',
+  'At Golden City Wholesale, I apply analytical thinking to sales performance, customer retention, inventory decisions, and market research. During my earlier internship, I generated 44 B2B leads and converted 23 into recurring customers, achieving a 52% conversion rate.',
+  'Through my M.S. in Marketing Analytics & Insights at Wright State University (GPA: 3.80/4.00), I expanded my expertise in statistical analysis, demand forecasting, predictive modeling, business intelligence, and digital marketing analytics. In a graduate campaign project, my team generated 463 conversions over 51 days through performance-driven campaign adjustments.',
+  'I work with Excel, Google Sheets, QuickBooks reporting, SPSS, and GA4, while developing my technical capabilities in SQL, Power BI, Tableau, and RapidMiner through academic projects and self-directed practice.',
+  'My academic background in finance and counseling psychology adds another dimension to my analytical approach. For me, analytics is not just about understanding what the numbers say, but investigating what drives them and translating those findings into meaningful decisions.',
 ]
 
 
@@ -48,15 +51,19 @@ export const aboutParagraphs = [
 export const skills = [
   {
     title: 'Analytics & Modeling',
-    items: ['Segmentation', 'Regression / ANOVA', 'Campaign Analysis', 'Predictive Modeling'],
+    items: ['Exploratory Data Analysis', 'Customer Segmentation', 'Regression / ANOVA', 'Campaign Analysis', 'Predictive Modeling', 'Demand Forecasting'],
   },
   {
     title: 'Data & Tools',
-    items: ['SQL', 'Tableau / Power BI', 'Excel (Advanced)', 'GA4'],
+    items: ['SQL', 'Tableau / Power BI', 'Advanced Excel / Google Sheets', 'SPSS / RapidMiner', 'GA4 / Google Tag Manager', 'QuickBooks Reporting'],
   },
   {
     title: 'Business Impact',
-    items: ['KPI Design', 'A/B testing', 'Customer Insights', 'Data Storytelling', 'Report Writing'],
+    items: ['KPI Design & Reporting', 'A/B Test Planning', 'Customer Insights', 'Competitive Analysis', 'Data Storytelling', 'Report Writing'],
+  },
+  {
+    title: 'Data Operations & Leadership',
+    items: ['Data Cleaning & Transformation', 'Data Quality Assurance', 'Root Cause Analysis', 'Operational Analytics', 'Process Improvement', 'Performance Management'],
   },
 ]
 
@@ -64,13 +71,13 @@ export const experience = [
   {
     company: 'Golden City Wholesale LLC',
     role: 'Marketing & Business Development Analyst',
-    period: 'Aug 2026 — Present',
+    period: 'Aug 2026 - Present',
     type: 'Full time',
     summary: [
-      'Analyze QuickBooks sales reports to identify fast-moving SKUs, repeat buyers, and aged inventory, driving reorder and pre-season stocking decisions',
-      'Own retention outreach for a recurring base of 40 to 60 B2B accounts, deciding which to re-engage when new inventory arrives',
-      'Manage the Google Business Profile, tracking monthly engagement trends',
-      'Run market and competitor research for management',
+      'Analyze QuickBooks sales reports to identify fast-moving SKUs, repeat buyers, and aged inventory, informing reorder and pre-season stocking decisions.',
+      'Manage customer retention outreach for a recurring base of 40-60 B2B accounts, identifying re-engagement opportunities based on customer relationships and new inventory availability.',
+      'Track and report monthly Google Business Profile performance, monitoring visibility, calls, direction requests, and customer engagement.',
+      'Conduct market and competitor research to identify business opportunities, competitive positioning, and emerging market trends, providing actionable findings to management.',
     ],
   },
   {
@@ -79,32 +86,39 @@ export const experience = [
     period: 'May 2025 — Apr 2026',
     type: 'Internship',
     summary: [
-      'Generated 44 leads through Facebook ad campaigns and WhatsApp outreach, converting 23 to recurring customers (52% conversion rate)',
-      'Tracked lead performance and ROI in Excel against targets',
-      'Identified 3 competitive positioning gaps through market and competitor research, delivering management-ready reports',
+      'Generated 44 B2B leads through Meta Ads campaigns and WhatsApp outreach, converting 23 into recurring customers and achieving a 52% lead-to-customer conversion rate.',
+      'Tracked lead performance, conversion rates, and marketing ROI in Excel against established targets.',
+      'Identified three competitive positioning gaps through market and competitor research, delivering management-ready reports to support business decisions.',
+      'Developed B2B product catalogs, promotional content, and short-form video assets to support customer acquisition and product visibility.',
     ],
   },
   {
     company: 'Umanga Nepal',
     role: 'Program Coordinator & Psycho-social Counselor',
-    period: '2021 — 2023',
+    period: 'Oct 2021 — Nov 2023',
     summary: [
-      'Coordinated 10+ mental wellbeing programs for 500+ participants, managing budgets, logistics, scheduling, recruitment, and follow-up with partners, sponsors, and donors, including post-program evaluation reports',
-      "Produced newsletters, email campaigns, flyers, and social posts, and built and launched the organization's website on WordPress",
-      'Grew organic social reach 40% through ongoing KPI tracking and content iteration',
-      'Wrote funding, sponsorship, and program proposals, and designed participant surveys analyzed in Excel and Google Sheets',
-      'Delivered individual counseling online and ran mental health awareness programs alongside other mental health professionals',
+      'Coordinated 10+ mental wellbeing programs reaching 500+ participants, managing budgets, logistics, scheduling, participant recruitment, and stakeholder communication.',
+      "Designed participant surveys, analyzed feedback using Excel and Google Sheets, and prepared post-program evaluation reports to assess outcomes and inform future initiatives.",
+      'Increased organic social media reach by 40% through ongoing KPI tracking, content development, and performance-based adjustments.',
+      "Managed digital communications, including newsletters, email campaigns, promotional materials, and social media content, and developed and launched the organization's WordPress website.",
+      'Prepared funding, sponsorship, and program proposals while maintaining relationships with partners, sponsors, donors, and other stakeholders.',
+      'Delivered individual psychosocial counseling and collaborated with mental health professionals to conduct awareness and community outreach programs.',
     ],
   },
   {
     company: 'CloudFactory Nepal (Sprout Technology Service Pvt. Ltd.)',
     role: 'Data Specialist',
-    period: '2019 — 2023',
-    type: 'Part-time',
+    period: 'Oct 2019 — Nov 2023',
+    type: 'Full-time',
     summary: [
-      'Validated and cleaned structured client datasets in Advanced Excel and Google Sheets alongside team members, within a team workload of 10M+ records held to a client-mandated error rate under 1%',
-      'Served as Team Captain for a 32 to 35 person team, assigning work, running QA checks, training new members, and reporting quality metrics to Team Leads',
-      'Maintained data governance standards and client confidentiality across company-wide information',
+      'Cleaned, transformed, audited, and validated high-volume client datasets, contributing to team operations handling 10M+ records under a client-mandated error threshold below 1%.',
+      'Used advanced Excel and Google Sheets functions, including VLOOKUP, conditional formatting, data validation, and filtering, to identify discrepancies and maintain data accuracy, consistency, and integrity.',
+      'Earned promotion to Team Captain, coordinating 32–35 team members through task allocation, workload management, quality assurance, and performance monitoring.',
+      'Developed performance trackers and reporting spreadsheets to monitor individual and team productivity, output volume, data accuracy, and adherence to client-defined KPIs.',
+      'Created and continuously improved training materials, operational templates, and standardized procedures accessible to the entire team, reducing onboarding time and improving workflow efficiency.',
+      'Conducted root cause analysis of recurring data quality issues and implemented targeted corrective training, helping some new team members reach full accuracy within their first month on the project.',
+      'Analyzed individual performance trends and provided personalized coaching, retraining, and constructive feedback to support performance improvement.',
+      'Reported team performance, operational challenges, and quality metrics to Team Leads and management to support data-driven operational decisions.',
     ],
   },
 ]
