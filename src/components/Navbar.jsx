@@ -7,6 +7,7 @@ const links = [
   { href: '#about', label: 'About' },
   { href: '#experience', label: 'Experience' },
   { href: '#projects', label: 'Projects' },
+  { href: '#education', label: 'Education' },
   { href: '#research-background', label: 'Research' },
   { href: '#blog', label: 'Blog' },
   { href: '#contact', label: 'Contact' },
@@ -68,7 +69,7 @@ export default function Navbar({ siteName }) {
           {siteName}
         </a>
 
-        <nav className="hidden items-center gap-1 md:flex" aria-label="Primary">
+        <nav className="hidden items-center gap-1 lg:flex" aria-label="Primary">
           {links.map(({ href, label }) => (
             <a
               key={href}
@@ -95,7 +96,7 @@ export default function Navbar({ siteName }) {
           </button>
         </nav>
 
-        <div className="flex items-center gap-2 md:hidden">
+        <div className="flex items-center gap-2 lg:hidden">
           <button
             type="button"
             onClick={toggle}
@@ -117,7 +118,7 @@ export default function Navbar({ siteName }) {
       </div>
 
       {open && (
-        <div className="border-t border-slate-200 bg-white px-4 py-4 dark:border-slate-800 dark:bg-slate-950 md:hidden">
+        <div className="border-t border-slate-200 bg-white px-4 py-4 dark:border-slate-800 dark:bg-slate-950 lg:hidden">
           <nav className="flex flex-col gap-1" aria-label="Mobile primary">
             {links.map(({ href, label }) => (
               <a

@@ -4,6 +4,7 @@ import Highlights from './components/Highlights'
 import About from './components/About'
 import Experience from './components/Experience'
 import Projects from './components/Projects'
+import Education from './components/Education'
 import ResearchBackground from './components/ResearchBackground'
 import Blog from './components/Blog'
 import Contact from './components/Contact'
@@ -20,6 +21,7 @@ function App() {
         <About />
         <Experience />
         <Projects />
+        <Education />
         <ResearchBackground />
         <Blog />
         <Contact />

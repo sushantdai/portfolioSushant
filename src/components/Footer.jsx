@@ -27,6 +27,9 @@ export default function Footer() {
             <a href="#projects" className="hover:text-white">
               Projects
             </a>
+            <a href="#education" className="hover:text-white">
+              Education
+            </a>
             <a href="#research-background" className="hover:text-white">
               Research
             </a>

@@ -15,7 +15,7 @@ export default function Experience() {
           Experience
         </h2>
         <p className="mt-2 max-w-2xl text-slate-600 dark:text-slate-400">
-          Roles across analytics, marketing, and mental health programs.
+          Professional experience across data operations, business analytics, marketing, research, and program management.
         </p>
 
         <ol className="mt-12 space-y-6">

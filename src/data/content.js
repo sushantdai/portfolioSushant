@@ -66,6 +66,42 @@ export const skills = [
   },
 ]
 
+export const education = [
+  {
+    degree: 'M.S. in Marketing Analytics & Insights',
+    institution: 'Wright State University',
+    location: 'Ohio, USA',
+    year: '2026',
+    distinction: 'GPA: 3.80/4.00',
+    focus: 'Statistical analysis, predictive modeling, marketing analytics, demand forecasting, and business intelligence.',
+    logo: '/wright-state-university-logo.jpg',
+  },
+  {
+    degree: 'Graduate Certificate in Digital Marketing',
+    institution: 'Wright State University',
+    location: 'Ohio, USA',
+    year: '2026',
+    logo: '/wright-state-university-logo.jpg',
+  },
+  {
+    degree: 'Post Graduate Diploma in Counseling Psychology',
+    institution: 'Tribhuvan University',
+    location: 'Nepal',
+    year: '2022',
+    focus: 'Behavioral research, psychological assessment, counseling methodologies, and outcome evaluation.',
+    logo: '/tribhuvan-university-logo.jpg',
+  },
+  {
+    degree: 'Bachelor of Business Administration — Finance',
+    institution: 'Graphic Era Deemed to be University',
+    location: 'India',
+    year: '2019',
+    distinction: 'CGPA: 8.16/10',
+    focus: 'Finance, business management, economics, statistics, and business research.',
+    logo: '/graphic-era-university-logo.webp',
+  },
+]
+
 export const experience = [
   {
     company: 'Golden City Wholesale LLC',
@@ -125,9 +161,9 @@ export const projects = [
   {
     id: 'demand-forecasting',
     title: 'Demand Forecasting & Marketing Decision Support Capstone',
-    tag: 'Marketing Analytics',
+    tag: 'Predictive Analytics',
     excerpt:
-      'Forecasted monthly sales across furniture, office supplies, and technology categories to inform campaign timing and promotional planning.',
+      'Forecasted monthly sales across furniture, office supplies, and technology categories to support campaign timing, promotional planning, and marketing decisions.',
     description:
       'Analyzed 9,800 historical transactions across furniture, office supplies, and technology from 2015 to 2018. Aggregated sales into monthly category-level time series and compared seasonal-naive baselines, Holt-Winters smoothing, a SARIMA-style model, Ridge regression with calendar features, and a weighted ensemble. Used 2018 as the holdout period to compare forecast performance. Translated historical demand patterns into category-specific campaign timing and promotional recommendations. The report describes its 2019 projections as directional planning forecasts and notes that the data cannot quantify campaign impact.',
     pdf: 'Demand Forecasting and Marketing Decision Support Capstone.pdf',
@@ -135,8 +171,8 @@ export const projects = [
   {
     id: 'rapidminer',
     title: 'Customer Purchase Behavior Prediction (RapidMiner)',
-    tag: 'Product discovery',
-    excerpt: 'Developed predictive models to identify high-probability customers based on behavioral and transaction data.',
+    tag: 'Predictive Modeling',
+    excerpt: 'Developed predictive models using behavioral and transaction data to identify customers with a higher likelihood of purchasing.',
     description:
       'Developed predictive models to identify high-probability customers based on behavioral and transaction data. Compared multiple models (Neural Network, K-NN, Decision Tree, Naïve Bayes) to evaluate prediction accuracy. Applied ROC and AUC analysis to assess model performance in customer classification. Used lift and gain analysis to identify high-value customer segments for targeted marketing. Demonstrated how predictive insights can improve campaign targeting and marketing ROI.',
     pdf: 'Customer Purchase Behavior Prediction (RapidMiner).pdf',
@@ -144,8 +180,8 @@ export const projects = [
   {
     id: 'tableau',
     title: 'Sales & Profit Analysis Dashboard (Tableau)',
-    tag: 'Tableau',
-    excerpt: 'Built interactive dashboards to analyze sales and profit trends across products, regions, and market size.',
+    tag: 'Business Intelligence',
+    excerpt: 'Built interactive Tableau dashboards to analyze sales performance and profitability across products, regions, and market segments.',
     description:
       'Built interactive dashboards to analyze sales and profit trends across products, regions, and market size. Identified differences in product performance between small and large markets. Analyzed the relationship between sales volume and profitability to support pricing and product decisions. Detected underperforming products and regions contributing to negative margins. Provided insights to support market segmentation and product strategy optimization.',
     pdf: 'Sales & Profit Analysis Dashboard (Tableau).pdf',
@@ -153,8 +189,8 @@ export const projects = [
   {
     id: 'spss',
     title: 'Consumer Behavior & Satisfaction Analysis (SPSS)',
-    tag: 'Analytics',
-    excerpt: 'Conducted statistical analysis to evaluate factors influencing customer satisfaction and behavior.',
+    tag: 'Statistical Analysis',
+    excerpt: 'Applied statistical analysis using SPSS to investigate factors associated with satisfaction and behavioral patterns.',
     description:
       'Conducted statistical analysis to evaluate factors influencing student satisfaction and behavior. Applied hypothesis testing (t-tests, ANOVA, chi-square) to identify significant differences across groups. Analyzed relationships between demographic variables and satisfaction outcomes. Evaluated trends over time to understand changes in consumer sentiment. Interpreted results to generate insights relevant to decision-making and strategy.',
     pdf: 'Consumer Behavior & Satisfaction Analysis (SPSS).pdf',
@@ -162,8 +198,8 @@ export const projects = [
   {
     id: 'marketing-campaign',
     title: 'Multi-Channel Marketing Campaign Analytics (Google Ads & Social Media)',
-    tag: 'Analytics',
-    excerpt: 'Designed and evaluated a digital marketing campaign across Google Ads, Facebook Ads, and influencer marketing.',
+    tag: 'Marketing Analytics',
+    excerpt: 'Evaluated digital campaign performance using channel-level metrics, conversion data, and performance-driven optimization.',
     description:
       'Designed and evaluated a digital marketing campaign using Google Ads, Facebook Ads, and influencer marketing. Analyzed campaign performance using key metrics such as impressions, CTR, CPC, and conversions. Identified audience segments and high-performing keywords driving engagement and conversions. Assessed the effectiveness of different content formats, with video content showing higher engagement. Recommended optimization strategies including retargeting, A/B testing, and budget reallocation.',
     pdf: 'Multi-Channel Marketing Campaign Analytics (Google Ads & Social Media).pdf',
@@ -171,8 +207,8 @@ export const projects = [
   {
     id: 'social-media-analytics',
     title: 'Social Media Analytics & Competitor Performance Analysis',
-    tag: 'Analytics',
-    excerpt: 'Analyzed social media performance across multiple platforms and conducted competitor benchmarking.',
+    tag: 'Competitive Intelligence',
+    excerpt: 'Analyzed social media performance, engagement trends, and competitor benchmarks to identify strategic opportunities.',
     description:
       'Analyzed social media performance across multiple platforms to evaluate engagement patterns and audience behavior. Conducted competitor benchmarking to identify differences in content strategy and engagement outcomes. Identified high-performing content types (e.g., promotional videos, image-based posts) and optimal posting times. Evaluated audience interaction metrics (likes, shares, comments, views) to understand content effectiveness. Provided data-driven recommendations to improve content strategy and increase audience engagement.',
     pdf: 'Social Media Analytics & Competitor Performance Analysis.pdf',
