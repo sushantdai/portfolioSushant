@@ -50,6 +50,8 @@ export default function Contact() {
           message: formData.message
         }
       )
+            window.dataLayer = window.dataLayer || []
+      window.dataLayer.push({ event: 'contact_form_success' })
       setSent(true)
       setFormData({ name: '', email: '', phone: '', message: '' })
       // Reset success message after 5 seconds
